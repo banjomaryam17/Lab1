@@ -1,0 +1,14 @@
+/Users/maryam/RiderProjects/Lab 1/bin/Debug/net8.0/Lab 1
+/Users/maryam/RiderProjects/Lab 1/bin/Debug/net8.0/Lab 1.deps.json
+/Users/maryam/RiderProjects/Lab 1/bin/Debug/net8.0/Lab 1.runtimeconfig.json
+/Users/maryam/RiderProjects/Lab 1/bin/Debug/net8.0/Lab 1.dll
+/Users/maryam/RiderProjects/Lab 1/bin/Debug/net8.0/Lab 1.pdb
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/Lab 1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/Lab 1.AssemblyInfoInputs.cache
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/Lab 1.AssemblyInfo.cs
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/Lab 1.csproj.CoreCompileInputs.cache
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/Lab 1.dll
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/refint/Lab 1.dll
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/Lab 1.pdb
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/Lab 1.genruntimeconfig.cache
+/Users/maryam/RiderProjects/Lab 1/obj/Debug/net8.0/ref/Lab 1.dll
